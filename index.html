@@ -1,0 +1,263 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+
+const App = () => {
+  const testimonials = [
+    {
+      quote: "Gracias a esta guía entendí que no estaba loca. Las señales eran reales.",
+      author: "María R."
+    },
+    {
+      quote: "No imaginé que se podía saber tanto observando el móvil. Me abrió los ojos.",
+      author: "Carlos P."
+    }
+  ];
+
+  const benefits = [
+    {
+      icon: "✅",
+      title: "Detecta patrones sospechosos sin invadir la privacidad"
+    },
+    {
+      icon: "✅",
+      title: "Aprende técnicas claras y comprobadas"
+    },
+    {
+      icon: "✅",
+      title: "Gana tranquilidad antes de actuar"
+    },
+    {
+      icon: "✅",
+      title: "Toma decisiones informadas"
+    }
+  ];
+
+  const faqs = [
+    {
+      question: "¿Necesito conocimientos técnicos?",
+      answer: "No, paso a paso con ejemplos claros."
+    },
+    {
+      question: "¿Cómo recibiré el material?",
+      answer: "Acceso digital inmediato."
+    },
+    {
+      question: "¿Funciona para iPhone y Android?",
+      answer: "Sí, ambos sistemas."
+    }
+  ];
+
+  const hotmartUrl = "https://pay.hotmart.com/X83417689E?sck=HOTMART_PRODUCT_PAGE&off=6mlsmoa9&hotfeature=32&_gl=1*109jxrm*_gcl_au*MTk1MDc4NjIxOS4xNzU2ODM3MjM4LjEwMTY0NDA5OTMuMTc2MjgzMDk4MC4xNzYyODMxMDIw*_ga*NzYyNTI3NDQ0LjE2NzUxMTY1OTI.*_ga_GQH2V1F11Q*czE3NjI4MzA3MDIkbzQ4JGcxJHQxNzYyODMxMDg5JGo2MCRsMCRoMA..&bid=1762831143988";
+
+  return (
+    <div className="bg-white text-gray-900 min-h-screen overflow-x-hidden">
+      {/* SECTION 1: HERO */}
+      <section className="relative min-h-screen flex items-center justify-center px-8 md:px-16 lg:px-32">
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute top-1/4 left-1/3 w-96 h-96 bg-green-500/10 rounded-full blur-3xl"></div>
+          <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-green-500/10 rounded-full blur-2xl"></div>
+          <div className="absolute top-1/2 left-1/4 w-48 h-48 bg-green-500/10 rounded-full blur-xl"></div>
+          <div className="absolute top-1/3 right-1/3 w-80 h-80 bg-beige-100/15 rounded-full blur-3xl"></div>
+          <div className="absolute bottom-1/3 left-1/4 w-56 h-56 bg-beige-100/10 rounded-full blur-2xl"></div>
+        </div>
+
+        <div className="relative z-10 w-full max-w-6xl flex flex-col lg:flex-row items-center justify-center gap-16">
+          <div className="lg:w-1/2 text-center space-y-8">
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight">
+              <span className="text-gray-900">Cómo descubrir si tu pareja te engaña</span>
+              <br />
+              <span className="text-green-600">usando solo su móvil — sin que lo note.</span>
+            </h1>
+            <p className="text-lg md:text-xl text-gray-600 leading-relaxed max-w-2xl mx-auto">
+              Aprende a detectar las señales digitales más sutiles que revelan la verdad. Sin confrontaciones, sin dramas, sin dejar rastro.
+            </p>
+            <a href={hotmartUrl} className="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-400 hover:to-green-500 text-white font-bold py-4 px-8 rounded-full text-lg shadow-lg transform hover:scale-105 transition-all duration-300 border border-green-500 inline-block">
+              Descargar ahora por solo 24 €
+            </a>
+            <p className="text-gray-600 text-sm mt-4">
+              Método comprobado creado por especialistas en análisis digital y relaciones humanas.
+            </p>
+          </div>
+
+          <motion.div className="flex justify-center mt-10" initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: "easeOut" }} viewport={{ once: true }}>
+            <img src="https://res.cloudinary.com/dwhy9jlx9/image/upload/v1762871738/Gemini_Generated_Image_g8ryfeg8ryfeg8ry-removebg-preview-removebg-preview-_1__j3jm19.webp" alt="Método comprobado" className="w-full max-w-md drop-shadow-xl object-contain rounded-2xl transition-all duration-700 ease-in-out hover:scale-[1.02]" />
+          </motion.div>
+        </div>
+      </section>
+
+      {/* SECTION 2 */}
+      <section className="py-20 px-8 md:px-16 lg:px-32 bg-[#FCFCF9]">
+        <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+          <div className="lg:w-1/2 space-y-8">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900">¿Sientes que algo ha cambiado en tu relación?</h2>
+            <p className="text-lg text-gray-600 leading-relaxed">Tu pareja parece distante, pasa más tiempo mirando el móvil… y tú ya no puedes ignorar esa sensación en el pecho.</p>
+            <p className="text-lg text-gray-600 leading-relaxed">Aprenderás a identificar patrones digitales reales, no suposiciones.</p>
+          </div>
+
+          <div className="relative w-full max-w-3xl mx-auto py-10">
+            <div className="relative w-full flex justify-center">
+              <div className="absolute bottom-0 w-[85%] h-24 blur-2xl opacity-70 pointer-events-none" style={{ background: "radial-gradient(circle at center, rgba(255,215,180,0.65) 0%, rgba(255,182,193,0.45) 45%, rgba(255,182,193,0) 80%)", filter: "blur(35px)", zIndex: 1 }}></div>
+
+              <img src="https://res.cloudinary.com/dwhy9jlx9/image/upload/v1762826338/Gemini_Generated_Image_1yvkrz1yvkrz1yvk-removebg-preview_1_zf59au.webp" alt="imagen seccion 2" className="relative z-[2] w-full max-w-md" />
+            </div>
+            <div className="mt-6 text-center">
+              <p className="text-lg leading-relaxed">Si no tomas acción hoy, la duda puede destruir lo que tanto te costó construir.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 3 */}
+      <section className="py-20 px-8 md:px-16 lg:px-32 bg-white">
+        <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+          <div className="lg:w-1/2 space-y-8">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900">Ignorar las señales no las hace desaparecer.</h2>
+            <p className="text-lg text-gray-600 leading-relaxed">Los mensajes ocultos, los silencios, los bloqueos… todo eso se convierte en una barrera invisible.</p>
+            <p className="text-lg text-gray-600 leading-relaxed">Si no tomas acción hoy, la duda puede destruir lo que tanto te costó construir.</p>
+          </div>
+
+          <motion.div className="flex justify-center mt-10" initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: "easeOut" }} viewport={{ once: true }}>
+            <img src="https://res.cloudinary.com/dwhy9jlx9/image/upload/v1762904119/Screenshot_-_2025-11-11T183238.825_rb1ryy.webp" alt="Ilustración acción/duda" className="w-full max-w-md drop-shadow-xl object-contain rounded-2xl transition-all duration-700 ease-in-out hover:scale-[1.02]" />
+          </motion.div>
+        </div>
+      </section>
+
+      {/* SECTION 4 */}
+      <section className="py-20 px-8 md:px-16 lg:px-32 bg-[#F5FDF5]">
+        <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+          <div className="lg:w-1/2 space-y-8">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900">Por eso creamos "Descubriendo la Verdad"</h2>
+            <p className="text-lg text-gray-600 leading-relaxed">Guía paso a paso para detectar infidelidades usando solo el móvil, sin herramientas invasivas ni conocimientos técnicos.</p>
+          </div>
+
+          <motion.div className="flex justify-center mt-10" initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: "easeOut" }} viewport={{ once: true }}>
+            <img src="https://res.cloudinary.com/dwhy9jlx9/image/upload/v1762895108/Celeste_Verde_y_Amarillo_Dibujado_a_Mano_Gatos_Cre%C3%A1_tu_Propio_Libro_de_Cuentos__9_-removebg-preview_mqjgqp.webp" alt="Presentación del producto" className="w-full max-w-md drop-shadow-xl object-contain rounded-2xl transition-all duration-700 ease-in-out hover:scale-[1.02]" />
+          </motion.div>
+        </div>
+      </section>
+
+      {/* SECTION 5: BENEFICIOS INMEDIATOS */}
+      <section className="py-20 px-8 md:px-16 lg:px-32 bg-white">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-900">Beneficios inmediatos</h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {benefits.map((benefit, index) => (
+              <div key={index} className="flex items-start space-x-6 p-8 bg-gray-50 rounded-2xl border border-gray-200">
+                <div className="text-4xl mt-1 text-green-600">{benefit.icon}</div>
+                <div>
+                  <h3 className="text-xl font-semibold mb-2 text-gray-900">{benefit.title}</h3>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 6: AUTORIDAD */}
+      <section className="py-20 px-8 md:px-16 lg:px-32 bg-[#FAF7F0]">
+        <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+          <div className="lg:w-1/2 space-y-8">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900">Desarrollado por especialistas en análisis digital y comportamiento humano</h2>
+            <p className="text-lg text-gray-600 leading-relaxed">Con más de 10 años ayudando a personas a descubrir la verdad sin comprometer su privacidad.</p>
+          </div>
+
+          <motion.div className="flex justify-center mt-10" initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: "easeOut" }} viewport={{ once: true }}>
+            <img src="https://res.cloudinary.com/dwhy9jlx9/image/upload/v1762904076/Screenshot_-_2025-11-11T182031.322_iquhq4.webp" alt="Ilustración experiencia/confianza" className="w-full max-w-md drop-shadow-xl object-contain rounded-2xl transition-all duration-700 ease-in-out hover:scale-[1.02]" />
+          </motion.div>
+        </div>
+      </section>
+
+      {/* SECTION 7: RAZONES PARA INVERTIR */}
+      <section className="py-20 px-8 md:px-16 lg:px-32 bg-white">
+        <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+          <div className="lg:w-1/2 space-y-8">
+            <h2 className="text-4xl md:text-5xl font-bold text-gray-900">Invertir en claridad es invertir en paz mental.</h2>
+            <p className="text-lg text-gray-600 leading-relaxed">Evitarás meses de angustia y discusiones.</p>
+          </div>
+
+          <motion.div className="flex justify-center mt-10" initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: "easeOut" }} viewport={{ once: true }}>
+            <img src="https://res.cloudinary.com/dwhy9jlx9/image/upload/v1762912740/Screenshot_-_2025-11-11T182151.466-removebg-preview_3_e4vqgn.webp" alt="Ilustración claridad/paz" className="w-full max-w-md drop-shadow-xl object-contain rounded-2xl transition-all duration-700 ease-in-out hover:scale-[1.02]" />
+          </motion.div>
+        </div>
+      </section>
+
+      {/* SECTION 8: TESTIMONIOS */}
+      <section className="py-20 px-8 md:px-16 lg:px-32 bg-[#FCFCF9]">
+        <div className="max-w-6xl mx-auto text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-16 text-gray-900">Lo que dicen quienes ya lo probaron</h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {testimonials.map((testimonial, index) => (
+              <div key={index} className="bg-gray-50 p-8 rounded-2xl border border-gray-200 relative">
+                <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-white text-xl">"</div>
+                <p className="text-lg text-gray-900 italic mb-6">"{testimonial.quote}"</p>
+                <p className="text-gray-800 font-semibold">— {testimonial.author}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 9: LA OFERTA */}
+      <section className="py-20 px-8 md:px-16 lg:px-32 bg-white">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="bg-gray-50 p-12 rounded-3xl shadow-2xl border border-gray-200 relative">
+            <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-green-500 to-green-600 text-white px-8 py-4 rounded-full font-bold">OFERTA ESPECIAL</div>
+
+            <h2 className="text-4xl md:text-5xl font-bold mb-8 text-gray-900">
+              Antes: <span className="line-through text-gray-500">49 €</span>
+              <br />
+              Hoy: <span className="text-green-600">24 €</span>
+            </h2>
+
+            <p className="text-lg text-gray-600 mb-8">Obtén acceso inmediato a la guía completa y descubre la verdad hoy mismo.</p>
+
+            <a href={hotmartUrl} className="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-400 hover:to-green-500 text-white font-bold py-6 px-12 rounded-full text-xl shadow-lg transform hover:scale-105 transition-all duration-300 border border-green-500 inline-block">👉 Quiero saber la verdad ahora</a>
+
+            <div className="absolute -top-8 -left-8 w-12 h-12 bg-green-500 rounded-full opacity-10"></div>
+            <div className="absolute -bottom-8 -right-8 w-8 h-8 bg-beige-300 rounded-full opacity-10"></div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 10: FAQ */}
+      <section className="py-20 px-8 md:px-16 lg:px-32 bg-[#F5FDF5]">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-gray-900">Preguntas frecuentes</h2>
+
+          <div className="space-y-6">
+            {faqs.map((faq, index) => (
+              <div key={index} className="bg-white p-8 rounded-2xl border border-gray-200">
+                <h3 className="text-xl font-semibold mb-4 text-gray-900">{faq.question}</h3>
+                <p className="text-gray-600">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 11: CIERRE */}
+      <section className="py-32 px-8 md:px-16 lg:px-32 bg-white relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-1/4 left-1/4 w-32 h-32 bg-green-500 rounded-full blur-3xl"></div>
+          <div className="absolute bottom-1/4 right-1/4 w-24 h-24 bg-beige-300 rounded-full blur-3xl"></div>
+        </div>
+
+        <div className="relative z-10 max-w-4xl mx-auto text-center space-y-12">
+          <h2 className="text-4xl md:text-6xl font-bold text-gray-900">No ignores esa voz interior.</h2>
+
+          <p className="text-xl text-gray-600 leading-relaxed">Precio especial termina pronto. Da el paso hoy y descubre la verdad.</p>
+
+          <motion.div className="flex justify-center mt-10" initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: "easeOut" }} viewport={{ once: true }}>
+            <img src="https://res.cloudinary.com/dwhy9jlx9/image/upload/v1762826331/Gemini_Generated_Image_73svnc73svnc73sv__3_-removebg-preview-_1__kbwd1c.webp" alt="Cierre de oferta" className="w-full max-w-md drop-shadow-xl object-contain rounded-2xl transition-all duration-700 ease-in-out hover:scale-[1.02]" />
+          </motion.div>
+
+          <a href={hotmartUrl} className="bg-gradient-to-r from-green-500 to-green-600 hover:from-green-400 hover:to-green-500 text-white font-bold py-6 px-16 rounded-full text-xl shadow-lg transform hover:scale-105 transition-all duration-300 border border-green-500 animate-pulse inline-block">Descubre la verdad ahora — 24 €</a>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default App;
